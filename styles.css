@@ -220,6 +220,35 @@ blockquote {
 }
 .news-list strong { color: var(--ink); }
 .news-list a { text-decoration: none; }
+.blog-panel { margin-top: 0; }
+.blog-panel .news-header > a {
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+}
+.blog-list {
+  margin: 0;
+  padding: 0 16px;
+  list-style: none;
+}
+.blog-list li {
+  min-height: 108px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--line);
+}
+.blog-list li:last-child { border-bottom: 0; }
+.blog-list time {
+  color: var(--muted);
+  font-size: 12px;
+}
+.blog-list a {
+  display: block;
+  margin-top: 5px;
+  font-size: 16px;
+  line-height: 1.5;
+  text-decoration: none;
+}
+.blog-list a:hover { text-decoration: underline; }
 .section {
   padding: 34px 0;
   border-bottom: 1px solid var(--line);
