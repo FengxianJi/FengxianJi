@@ -70,6 +70,8 @@ a:hover { color: var(--accent-dark); }
   top: 76px;
   align-self: start;
   min-width: 0;
+  max-height: calc(100dvh - 76px);
+  overflow-y: auto;
   padding: 18px 4px 18px 0;
 }
 .portrait {
@@ -355,10 +357,10 @@ blockquote {
 
 .project-card {
   display: grid;
-  grid-template-columns: 112px minmax(0, 1fr);
-  gap: 24px;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 14px;
   align-items: center;
-  padding: 24px;
+  padding: 16px;
   border: 1px solid var(--line);
   background: var(--tint);
 }
@@ -366,7 +368,7 @@ blockquote {
   display: block;
   width: 88px;
   height: 88px;
-  margin: 0 auto;
+  margin: 0;
   object-fit: contain;
 }
 .project-kicker {
@@ -379,9 +381,24 @@ blockquote {
 }
 .project-card h3 {
   margin-top: 5px;
-  font-size: 22px;
+  font-size: 20px;
 }
-.project-card p { margin-top: 8px; }
+.project-card p {
+  margin: 8px 0 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+.sidebar-project {
+  margin-top: 28px;
+  padding-top: 22px;
+  border-top: 1px solid var(--line);
+  scroll-margin-top: 90px;
+}
+.sidebar-project .section-heading { margin-bottom: 14px; }
+.sidebar-project h2 {
+  margin: 0;
+  font: 700 22px/1.2 Georgia, "Times New Roman", serif;
+}
 .text-link {
   display: inline-block;
   margin-top: 13px;
@@ -487,6 +504,8 @@ footer p { margin: 0; }
   }
   .profile-panel {
     position: static;
+    max-height: none;
+    overflow-y: visible;
     display: grid;
     grid-template-columns: 112px minmax(0, 1fr);
     column-gap: 20px;
@@ -502,6 +521,7 @@ footer p { margin: 0; }
   .profile-panel h1 { font-size: 30px; }
   .role, .tagline { margin-top: 5px; }
   .tagline { margin-bottom: 10px; }
+  .sidebar-project { grid-column: 1 / -1; }
 }
 
 @media (max-width: 700px) {
