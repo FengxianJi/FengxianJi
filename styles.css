@@ -244,7 +244,8 @@ blockquote {
 .blog-list a {
   display: block;
   margin-top: 5px;
-  font-size: 16px;
+  color: var(--ink);
+  font-size: 14px;
   line-height: 1.5;
   text-decoration: none;
 }
@@ -344,7 +345,8 @@ blockquote {
 }
 .publication-card h3 {
   margin: 0;
-  font: 700 22px/1.28 Georgia, "Times New Roman", serif;
+  color: var(--ink);
+  font: 700 17px/1.4 Georgia, "Times New Roman", serif;
 }
 .publication-card .authors {
   margin-top: 10px;
@@ -583,7 +585,6 @@ footer p { margin: 0; }
   .hero h2, .section h2 { font-size: 25px; }
   .interest-grid, .project-card { grid-template-columns: 1fr; }
   .publication-figure a { height: 180px; padding: 8px; }
-  .publication-card h3 { font-size: 20px; }
   .project-logo { width: 78px; height: 78px; margin: 0; }
   blockquote { padding: 13px 15px; }
   .news-panel { height: 260px; }
