@@ -521,6 +521,7 @@ footer p { margin: 0; }
   .profile-panel h1 { font-size: 30px; }
   .role, .tagline { margin-top: 5px; }
   .tagline { margin-bottom: 10px; }
+  .profile-panel blockquote { grid-column: 1 / -1; }
   .sidebar-project { grid-column: 1 / -1; }
 }
 
