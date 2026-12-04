@@ -336,7 +336,7 @@ blockquote {
 }
 .publication-content { padding: 4px 8px 4px 24px; }
 .publication-venue {
-  margin: 0 0 6px !important;
+  margin: 0 0 3px !important;
   color: var(--accent) !important;
   font-size: 12px;
   font-weight: 800;
@@ -349,7 +349,7 @@ blockquote {
   font: 700 17px/1.4 Georgia, "Times New Roman", serif;
 }
 .publication-card .authors {
-  margin-top: 10px;
+  margin-top: 5px;
   color: var(--ink);
   font-size: 14px;
   line-height: 1.55;
@@ -360,7 +360,10 @@ blockquote {
   font-weight: 800;
 }
 .publication-card .authors strong { color: var(--accent); }
-.publication-card .authors + p { font-size: 15px; }
+.publication-card .authors + p {
+  margin-top: 6px;
+  font-size: 15px;
+}
 .tag-row {
   display: flex;
   flex-wrap: wrap;
