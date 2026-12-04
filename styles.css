@@ -489,10 +489,10 @@ blockquote {
 }
 .award-list li {
   padding: 13px 0 13px 24px;
-  border-bottom: 1px solid var(--line);
   background: linear-gradient(var(--accent), var(--accent)) no-repeat 2px center / 7px 7px;
 }
 .award-list li:first-child { border-top: 1px solid var(--line); }
+.award-list li:last-child { border-bottom: 1px solid var(--line); }
 .contact-section { border-bottom: 0; }
 .contact-section p { margin-bottom: 18px; }
 .contact-button {
